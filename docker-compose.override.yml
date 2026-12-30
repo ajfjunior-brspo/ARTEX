@@ -1,0 +1,7 @@
+# Lab camada 1 (2026-12-21): ARTEX_TOOL_RAG nao esta na lista de env do compose base.
+# Remover este arquivo desfaz.
+services:
+  artex:
+    environment:
+      ARTEX_TOOL_RAG: "on"
+      ARTEX_TOOL_RAG_TOPK: "12"
